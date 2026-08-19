@@ -1,0 +1,8 @@
+id: source.declarative-research-source
+name: Declarative API/RSS/HTML Research Source
+version: 0.3.0
+kind: source
+description: Policy-controlled public API, RSS and explicitly allowed HTML collection.
+entrypoint: declarative
+trusted: true
+capabilities: [collect.public]

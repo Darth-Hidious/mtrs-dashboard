@@ -1,0 +1,13 @@
+services:
+  radar:
+    build: .
+    ports: ["8080:8080"]
+    volumes:
+      - radar-data:/data
+      - ./user-plugins:/app/user-plugins
+    environment:
+      TREND_RADAR_PROFILE: config/profiles/demo.yaml
+      TREND_RADAR_PLUGIN_PATH: /app/user-plugins
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+volumes:
+  radar-data:

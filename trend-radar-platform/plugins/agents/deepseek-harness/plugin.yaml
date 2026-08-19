@@ -1,0 +1,12 @@
+id: agent.deepseek-harness
+name: DeepSeek Harness Bridge
+version: 0.3.0
+kind: agent
+description: Optional dsh headless runner, composed as a replaceable agent plugin.
+entrypoint: declarative
+trusted: true
+capabilities: [agent.run]
+config:
+  package: "@deepseek-ai/dsh@0.1.0-rc.7"
+  permission_mode: read-only
+  timeout_seconds: 240

@@ -1,0 +1,15 @@
+id: view.provenance
+name: Evidence & PROV-O
+version: 0.3.0
+kind: view
+description: Inspect entities, activities, agents and derivation chains.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: provenance
+  title: Evidence & PROV-O
+  icon: provenance
+  order: 50
+  renderer: builtin:provenance
+  sandbox: false

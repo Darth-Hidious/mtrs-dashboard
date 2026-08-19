@@ -1,0 +1,15 @@
+id: view.sources
+name: Sources & Collection
+version: 0.3.0
+kind: view
+description: Public API catalogue and research-policy-controlled collection.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: sources
+  title: Sources & Collection
+  icon: source
+  order: 40
+  renderer: builtin:sources
+  sandbox: false

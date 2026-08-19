@@ -1,0 +1,24 @@
+name: base
+settings:
+  title: Mittelhessen Trend Radar
+  region: Mittelhessen
+plugins:
+  source.public-apis-catalog: {enabled: true}
+  source.declarative-research-source: {enabled: true}
+  transform.openrouter-signal-extractor: {enabled: true}
+  model.jax-local-clusters: {enabled: true}
+  model.jax-dynamic-hawkes: {enabled: true}
+  agent.deepseek-harness:
+    enabled: true
+    config:
+      package: "@deepseek-ai/dsh@0.1.0-rc.7"
+      permission_mode: read-only
+      timeout_seconds: 240
+  view.executive-radar: {enabled: true}
+  view.local-cluster-map: {enabled: true}
+  view.ontology-map: {enabled: true}
+  view.sources: {enabled: true}
+  view.provenance: {enabled: true}
+  view.agent-runs: {enabled: true}
+  view.model-lab: {enabled: true}
+  view.plugin-manager: {enabled: true}

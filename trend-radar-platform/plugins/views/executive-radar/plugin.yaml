@@ -1,0 +1,15 @@
+id: view.executive-radar
+name: Executive Radar
+version: 0.3.0
+kind: view
+description: Executive portfolio of regional signals and uncertainty.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: executive-radar
+  title: Executive Radar
+  icon: radar
+  order: 10
+  renderer: builtin:executiveRadar
+  sandbox: false

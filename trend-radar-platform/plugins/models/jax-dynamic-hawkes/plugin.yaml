@@ -1,0 +1,8 @@
+id: model.jax-dynamic-hawkes
+name: JAX Dynamic Marked Hawkes
+version: 0.3.0
+kind: model
+description: Stability-constrained event excitation and differentiable likelihood.
+entrypoint: declarative
+trusted: true
+capabilities: [model.hawkes]

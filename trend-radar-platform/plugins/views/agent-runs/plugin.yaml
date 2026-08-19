@@ -1,0 +1,15 @@
+id: view.agent-runs
+name: LLM & Agents
+version: 0.3.0
+kind: view
+description: OpenRouter BYO model and optional DeepSeek Harness runs.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: agent-runs
+  title: LLM & Agents
+  icon: agent
+  order: 60
+  renderer: builtin:agentRuns
+  sandbox: false

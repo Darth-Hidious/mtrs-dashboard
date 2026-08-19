@@ -1,0 +1,15 @@
+id: view.model-lab
+name: Model Lab
+version: 0.3.0
+kind: view
+description: JAX diagnostics, lenses and executable SymPy definitions.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: model-lab
+  title: Model Lab
+  icon: math
+  order: 70
+  renderer: builtin:modelLab
+  sandbox: false
