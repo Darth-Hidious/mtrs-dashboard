@@ -1,0 +1,15 @@
+id: view.ontology-map
+name: Trend Ontology
+version: 0.3.0
+kind: view
+description: Mega → macro → micro → local relationship map.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: ontology-map
+  title: Trend Ontology
+  icon: ontology
+  order: 30
+  renderer: builtin:ontologyMap
+  sandbox: false

@@ -1,0 +1,15 @@
+id: view.plugin-manager
+name: Plugins & Layers
+version: 0.3.0
+kind: view
+description: Everything is a plugin; inspect and extend layered composition.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: plugin-manager
+  title: Plugins & Layers
+  icon: plugins
+  order: 80
+  renderer: builtin:pluginManager
+  sandbox: false

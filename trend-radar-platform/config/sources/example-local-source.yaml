@@ -1,0 +1,15 @@
+id: source.user.mittelhessen-example
+name: Example Mittelhessen RSS source
+version: 1.0.0
+kind: source
+trusted: false
+entrypoint: declarative
+capabilities: [collect.public]
+config:
+  source_type: rss
+  url: https://example.org/news/feed.xml
+  region: Mittelhessen
+  terms_note: "Replace with the source's actual licence/terms and document the lawful research basis."
+  enabled: false
+  max_items: 25
+  tags: [regional-news]

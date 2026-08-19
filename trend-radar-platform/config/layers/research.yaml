@@ -1,0 +1,16 @@
+name: research-policy
+collection_policy:
+  purpose: research-only
+  banner: >-
+    SCRAPING / DATA COLLECTION FOR RESEARCH PURPOSES ONLY — APIs and RSS first; HTML requires
+    an explicit domain allowlist and must obey robots.txt, source terms and rate limits. No
+    login, paywall, CAPTCHA, access-control or anti-bot bypass.
+  html_scraping_enabled: false
+  obey_robots_txt: true
+  require_terms_note: true
+  allow_private_networks: false
+  requests_per_minute_per_domain: 10
+  max_response_bytes: 5000000
+  allowed_schemes: [https]
+  blocked_content_types: [application/octet-stream, application/x-executable]
+  html_allowed_domains: []

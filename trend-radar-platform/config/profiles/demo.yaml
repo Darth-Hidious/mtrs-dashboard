@@ -1,0 +1,6 @@
+name: demo
+layers:
+  - ../layers/base.yaml
+  - ../layers/research.yaml
+  - ../layers/demo.yaml
+runtime_overlay_env: TREND_RADAR_RUNTIME_OVERLAY

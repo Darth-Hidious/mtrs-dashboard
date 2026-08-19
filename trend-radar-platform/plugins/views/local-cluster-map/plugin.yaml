@@ -1,0 +1,16 @@
+id: view.local-cluster-map
+name: Local Cluster Map
+version: 0.3.0
+kind: view
+description: Siemens-style multi-lens local organisation and evidence clustering in
+  JAX.
+trusted: true
+capabilities:
+- read.dashboard
+view:
+  route: local-cluster-map
+  title: Local Cluster Map
+  icon: graph
+  order: 20
+  renderer: builtin:localClusterMap
+  sandbox: false

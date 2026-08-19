@@ -1,0 +1,8 @@
+id: model.jax-local-clusters
+name: JAX Multi-layer Local Clustering
+version: 0.3.0
+kind: model
+description: Organisation/signal graph clustering with lenses and uncertainty.
+entrypoint: declarative
+trusted: true
+capabilities: [model.cluster]

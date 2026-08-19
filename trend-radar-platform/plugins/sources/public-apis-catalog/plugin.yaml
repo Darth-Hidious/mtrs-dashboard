@@ -1,0 +1,10 @@
+id: source.public-apis-catalog
+name: Public APIs Catalogue
+version: 0.3.0
+kind: source
+description: Imports public-apis/public-apis as discovery metadata only.
+entrypoint: declarative
+trusted: true
+capabilities: [catalogue.read]
+config:
+  catalogue_only: true

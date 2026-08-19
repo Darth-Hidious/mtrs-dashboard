@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/mittelhessen-trend-radar/plugin.schema.json",
+  "title": "Mittelhessen Trend Radar plugin manifest",
+  "type": "object",
+  "required": ["id", "name", "version", "kind"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_.-]{2,127}$"},
+    "name": {"type": "string", "minLength": 1},
+    "version": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["source", "transform", "model", "agent", "view"]},
+    "description": {"type": "string"},
+    "entrypoint": {"type": ["string", "null"]},
+    "trusted": {"type": "boolean", "default": false},
+    "capabilities": {"type": "array", "items": {"type": "string"}},
+    "requires": {"type": "array", "items": {"type": "string"}},
+    "config": {"type": "object"},
+    "view": {
+      "type": "object",
+      "required": ["route", "title", "renderer"],
+      "properties": {
+        "route": {"type": "string"},
+        "title": {"type": "string"},
+        "icon": {"type": "string"},
+        "order": {"type": "integer"},
+        "renderer": {"type": "string"},
+        "schema": {"type": "object"},
+        "entry": {"type": ["string", "null"]},
+        "sandbox": {"type": "boolean"}
+      }
+    }
+  },
+  "additionalProperties": false
+}

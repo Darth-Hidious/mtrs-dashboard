@@ -1,0 +1,8 @@
+id: transform.openrouter-signal-extractor
+name: OpenRouter Structured Signal Extractor
+version: 0.3.0
+kind: transform
+description: BYO-model extraction with heuristic fallback and PROV-O records.
+entrypoint: declarative
+trusted: true
+capabilities: [llm.extract]
